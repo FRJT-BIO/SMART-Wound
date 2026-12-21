@@ -38,9 +38,9 @@ choose **Download ZIP** (or run
 The macro is written natively in the ImageJ macro language and needs only a
 standard ImageJ/Fiji installation.
 
-- **Option 1 - run it from the menu (easiest):** in ImageJ/Fiji open
-  **Plugins > Macros > Run...** and select **`macro/SMART-Wound.ijm`** from the
-  unzipped folder. That is all - nothing to copy or install.
+- **Option 1 (Recommended) - run it from the menu (easiest):** in ImageJ/Fiji
+  open **Plugins > Macros > Run...** and select **`macro/SMART-Wound.ijm`** from
+  the unzipped folder. That is all - nothing to copy or install.
 - **Option 2 - copy the file:** copy **`macro/SMART-Wound.ijm`** into your
   **`Fiji.app/macros`** folder, then run it the same way
   (**Plugins > Macros > Run...**), with the file always kept in one place.
@@ -50,8 +50,8 @@ standard ImageJ/Fiji installation.
 Use **`plugin/SMART-Wound_.jar`** (or download it from the
 [latest release](https://github.com/FRJT-BIO/SMART-WOUND/releases)).
 
-- **Option 1 - install it from the menu (easiest):** in ImageJ/Fiji open
-  **Plugins > Install...**, select **`SMART-Wound_.jar`**, then **restart**
+- **Option 1 (Recommended) - install it from the menu (easiest):** in ImageJ/Fiji
+  open **Plugins > Install...**, select **`SMART-Wound_.jar`**, then **restart**
   ImageJ/Fiji. It appears under **Plugins > SMART-Wound...**.
 - **Option 2 - copy the file:** copy **`SMART-Wound_.jar`** into your
   **`Fiji.app/plugins`** folder and **restart** ImageJ/Fiji. Run it from

@@ -40,7 +40,7 @@ License : GNU General Public License v3.0 (see the LICENSE file)
   The macro is written natively in the ImageJ macro language and needs
   only a standard ImageJ/Fiji installation.
 
-  Option 1 - run it from the menu (easiest):
+  Option 1 (Recommended) - run it from the menu (easiest):
      In ImageJ/Fiji open  Plugins > Macros > Run...  and select
      macro/SMART-Wound.ijm  from the unzipped folder.
      That is all - nothing to copy or install.
@@ -58,7 +58,7 @@ License : GNU General Public License v3.0 (see the LICENSE file)
   Use  plugin/SMART-Wound_.jar  (or download it from the "Releases"
   page).
 
-  Option 1 - install it from the menu (easiest):
+  Option 1 (Recommended) - install it from the menu (easiest):
      In ImageJ/Fiji open  Plugins > Install... , select
      SMART-Wound_.jar , then restart ImageJ/Fiji. It appears under
      Plugins > SMART-Wound...
