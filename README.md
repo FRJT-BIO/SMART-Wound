@@ -31,9 +31,16 @@ same pipeline and producing the same measurements - use whichever you prefer:
 The macro is written natively in the ImageJ macro language and needs only a
 standard ImageJ/Fiji installation.
 
-1. Download **`SMART-Wound.ijm`** from the **`macro/`** folder of this repository.
-2. Place it in your ImageJ/Fiji **`macros`** folder.
-3. Run it from **Plugins > Macros > Run...** and select **`SMART-Wound.ijm`**.
+1. **Download the repository:** on this GitHub page click the green **Code**
+   button and choose **Download ZIP** (or run
+   `git clone https://github.com/FRJT-BIO/SMART-WOUND.git`), then unzip it.
+2. In ImageJ/Fiji open **Plugins > Macros > Run...** and select
+   **`macro/SMART-Wound.ijm`** from the unzipped folder. That is all - nothing
+   to copy or install.
+
+**Second option (copy the file):** copy **`macro/SMART-Wound.ijm`** into your
+**`Fiji.app/macros`** folder, then run it the same way
+(**Plugins > Macros > Run...**) with the file always kept in one place.
 
 ## Install - Option 2: pre-built plug-in
 
