@@ -14,11 +14,11 @@ as wound. A nearly-closed wound correctly measures as negligible area, and a
 per-image **confidence score** flags uncertain frames for manual review.
 
 SMART-Wound ships **two interchangeable ways to run it**, both implementing the
-same pipeline and producing the same measurements — use whichever you prefer:
+same pipeline and producing the same measurements - use whichever you prefer:
 
-- **`macro/SMART-Wound.ijm`** — a self-contained **ImageJ macro** (no plugins or
+- **`macro/SMART-Wound.ijm`** - a self-contained **ImageJ macro** (no plugins or
   dependencies; runs on any standard ImageJ/Fiji).
-- **`plugin/SMART-Wound_.jar`** — a pre-built **Java plug-in** for the Plugins menu.
+- **`plugin/SMART-Wound_.jar`** - a pre-built **Java plug-in** for the Plugins menu.
 
 <p align="center">
   <img src="docs/icon.png" width="120" alt="SMART-Wound icon">
@@ -26,7 +26,7 @@ same pipeline and producing the same measurements — use whichever you prefer:
 
 ---
 
-## Install — Option 1: run as a macro (recommended, no dependencies)
+## Install - Option 1: run as a macro (recommended, no dependencies)
 
 The macro is written natively in the ImageJ macro language and needs only a
 standard ImageJ/Fiji installation.
@@ -35,7 +35,7 @@ standard ImageJ/Fiji installation.
 2. Place it in your ImageJ/Fiji **`macros`** folder.
 3. Run it from **Plugins > Macros > Run...** and select **`SMART-Wound.ijm`**.
 
-## Install — Option 2: pre-built plug-in
+## Install - Option 2: pre-built plug-in
 
 1. Download **`SMART-Wound_.jar`** from the **`plugin/`** folder of this repository
    (or from the [latest release](https://github.com/FRJT-BIO/SMART-WOUND/releases)).
@@ -48,9 +48,9 @@ No compilation or dependencies required.
 > **Keep the underscore in `SMART-Wound_.jar`.** ImageJ only scans a plug-in JAR
 > whose file name contains an underscore; renaming it to `SMART-Wound.jar` makes
 > the plug-in invisible (it will not appear in the menu). The underscore shows
-> only in the file name — the menu command is still **SMART-Wound...**.
+> only in the file name - the menu command is still **SMART-Wound...**.
 
-> **Which should I use?** Either — they are built from the same algorithm and give
+> **Which should I use?** Either - they are built from the same algorithm and give
 > the same results. The macro is the simplest (nothing to compile, nothing to
 > install); the plug-in adds a menu entry under Plugins and a scriptable API.
 
@@ -71,7 +71,7 @@ Run...** for the macro). Both open the **same dialog**:
 |---|---|
 | **Input directory** | Folder of images to process. *Leave empty to process the currently open image instead.* |
 | **Output directory** | Where results are written (batch mode). If empty in batch, a `SMART-Woundoutput` folder is created next to the input. |
-| **Magnification** | Objective magnification `4X/5X/10X/20X/40X` — scales the resolution-dependent radii (default **5X**). |
+| **Magnification** | Objective magnification `4X/5X/10X/20X/40X` - scales the resolution-dependent radii (default **5X**). |
 | **Scratch axis** | Orientation of the wound: `Vertical` (default) / `Horizontal` / `Auto`. |
 | **Pixel size (um/px)** | Pixel size for areas in um². `0` = report area in pixels only (NA in the um² column). |
 | **Background method** | `Gaussian blur` (default) / `Rolling ball` / `Median`. |
@@ -87,7 +87,7 @@ Run...** for the macro). Both open the **same dialog**:
 | **Sub-analysis band margin %** | Margin around the tracked wound band on the re-analysis pass (default **60**). |
 | **"No wound" cutoff** | Relative texture-dip below which a well is called fully healed (default **0.45**). |
 | **Min confidence warn %** | Frames scoring below this are flagged low-confidence (default **70**). |
-| **Overlay opacity %** | Highlight opacity, 0–100 (default **50**). |
+| **Overlay opacity %** | Highlight opacity, 0-100 (default **50**). |
 | **Wound / Cells colour** | Highlight colours; pick a named colour or **`Custom (hex)`** and type a hex code in the fields below. |
 | **Image format** | TIFF / PNG / JPEG. |
 | **Drop objects touching the side edges** | Remove regions that touch the left/right (or top/bottom) border (default **on**). |
