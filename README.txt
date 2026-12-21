@@ -24,35 +24,48 @@ the same pipeline and producing the same measurements:
 License : GNU General Public License v3.0 (see the LICENSE file)
 
 
+  SMART-Wound can be run as a macro (A) or as a pre-built plug-in (B).
+  Both open the same dialog and give the same results - pick whichever
+  is easier.
+
+  First, get the files: on the GitHub page click the green "Code" button
+  and choose "Download ZIP" (or: git clone
+  https://github.com/FRJT-BIO/SMART-WOUND.git), then unzip it.
+
+
 ------------------------------------------------------------------------
-  INSTALL - OPTION 1: run as a macro  (recommended, no dependencies)
+  A. RUN AS A MACRO  (no dependencies, recommended)
 ------------------------------------------------------------------------
 
   The macro is written natively in the ImageJ macro language and needs
   only a standard ImageJ/Fiji installation.
 
-  1. Download the repository: on the GitHub page click the green "Code"
-     button and choose "Download ZIP" (or: git clone
-     https://github.com/FRJT-BIO/SMART-WOUND.git), then unzip it.
-  2. In ImageJ/Fiji open:  Plugins > Macros > Run...  and select
+  Option 1 - run it from the menu (easiest):
+     In ImageJ/Fiji open  Plugins > Macros > Run...  and select
      macro/SMART-Wound.ijm  from the unzipped folder.
      That is all - nothing to copy or install.
 
-  Second option (copy the file):
+  Option 2 - copy the file:
      Copy  macro/SMART-Wound.ijm  into your  Fiji.app/macros  folder and
      run it the same way (Plugins > Macros > Run...), with the file
      always kept in one place.
 
 
 ------------------------------------------------------------------------
-  INSTALL - OPTION 2: pre-built plug-in
+  B. RUN AS A PRE-BUILT PLUG-IN
 ------------------------------------------------------------------------
 
-  1. Download  SMART-Wound_.jar  from the  plugin/  folder of this
-     repository (or from the "Releases" page).
-  2. Copy it into your  ImageJ/plugins   (or  Fiji.app/plugins)  folder.
-  3. Restart ImageJ/Fiji.
-  4. Run it from:   Plugins > SMART-Wound...
+  Use  plugin/SMART-Wound_.jar  (or download it from the "Releases"
+  page).
+
+  Option 1 - install it from the menu (easiest):
+     In ImageJ/Fiji open  Plugins > Install... , select
+     SMART-Wound_.jar , then restart ImageJ/Fiji. It appears under
+     Plugins > SMART-Wound...
+
+  Option 2 - copy the file:
+     Copy  SMART-Wound_.jar  into your  Fiji.app/plugins  folder and
+     restart ImageJ/Fiji. Run it from  Plugins > SMART-Wound...
 
   No compilation or dependencies required.
 
